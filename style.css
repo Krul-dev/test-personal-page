@@ -1,0 +1,178 @@
+/* =============================== */
+/* Theme variables                 */
+/* =============================== */
+
+:root {
+  /* Layout */
+  --max-width: 860px;
+  --pad-x: 2rem;
+  --pad-y: 1rem;
+
+  /* Colors */
+  --page-bg: #D8D8D8;
+  --panel-bg: #E5E5E5;
+  --header-bg: #0039A6;
+  --nav-bg: #494949;
+  --nav-hover-bg: #525252;
+
+  --text-main: #151515;
+  --text-inverse: #FFFFFF;
+
+  --link-main: #0039A6;
+  --link-hover: #0058ff;
+}
+
+/* =============================== */
+/* Base                            */
+/* =============================== */
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background-color: var(--page-bg);
+  font-family: system-ui, sans-serif;
+  color: var(--text-main);
+}
+
+/* =============================== */
+/* Typography                      */
+/* =============================== */
+
+h1, h2, h3, h4, h5, h6 {
+  margin-top: 0;
+  margin-bottom: 0.5rem;
+}
+
+a {
+  font-weight: bold;
+  text-decoration: none;
+  color: var(--link-main);
+}
+
+a:hover {
+  color: var(--link-hover);
+}
+
+/* =============================== */
+/* Header                          */
+/* =============================== */
+
+header {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  background-color: var(--header-bg);
+  color: var(--text-inverse);
+}
+
+/* Header title + logo row */
+.header-content {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: var(--pad-y) var(--pad-x);
+}
+
+/* Site title */
+.header-content h1 {
+  margin: 0;
+  font-size: 2rem;
+}
+
+/* Logo */
+#logo {
+  display: block;
+  height: 48px;
+  width: auto;
+  margin-left: auto;
+}
+
+/* Banner image */
+#banner-image {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+/* =============================== */
+/* Navigation                      */
+/* =============================== */
+
+nav {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  background-color: var(--nav-bg);
+  color: var(--text-inverse);
+}
+
+nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+}
+
+nav li {
+  flex: 1;
+}
+
+nav a {
+  display: block;
+  padding: 0.3rem 0;
+  color: var(--text-inverse);
+  text-align: center;
+  text-transform: uppercase;
+}
+
+nav a:hover {
+  background-color: var(--nav-hover-bg);
+  color: var(--text-inverse);
+}
+
+/* =============================== */
+/* Main content                    */
+/* =============================== */
+
+main {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: var(--pad-y) var(--pad-x);
+  background-color: var(--panel-bg);
+}
+
+/* =============================== */
+/* Profile section                 */
+/* =============================== */
+
+.profile {
+  display: flex;
+  align-items: flex-start;
+  gap: 2rem;
+  flex-wrap: wrap;
+  margin-bottom: 3rem;
+}
+
+#profile-picture {
+  height: 9.5rem;
+  width: auto;
+  margin-left: auto;
+}
+
+/* =============================== */
+/* Footer                          */
+/* =============================== */
+
+footer {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  background-color: var(--nav-bg);
+  color: var(--text-inverse);
+  padding: var(--pad-y) var(--pad-x);
+}
+
+footer p {
+  margin: 0;
+  font-size: 0.9rem;
+}
