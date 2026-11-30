@@ -7,19 +7,24 @@
   --max-width: 860px;
   --pad-x: 2rem;
   --pad-y: 1rem;
+  --footer-pad-y: 0.2rem;
 
   /* Colors */
   --page-bg: #D8D8D8;
   --panel-bg: #E5E5E5;
-  --header-bg: #0039A6;
+  --header-bg: #00245C;
   --nav-bg: #494949;
   --nav-hover-bg: #525252;
 
   --text-main: #151515;
   --text-inverse: #FFFFFF;
+  --text-subtitle: #D2DEEF;
 
-  --link-main: #0039A6;
-  --link-hover: #0058ff;
+  --link-main: #002B80;
+  --link-hover: #0045B5;
+
+  --separator-color: #737373;
+  --border-color: #C5C5C5;
 }
 
 /* =============================== */
@@ -72,19 +77,36 @@ header {
   display: flex;
   align-items: center;
   gap: 1rem;
-  padding: var(--pad-y) var(--pad-x);
+  padding: 0.75rem var(--pad-x);
+}
+
+/* Site identity */
+.site-identity {
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
 }
 
 /* Site title */
-.header-content h1 {
+.site-identity h1 {
   margin: 0;
-  font-size: 2rem;
+  font-size: 1.8rem;
+  font-weight: 500;
+  letter-spacing: 0.02em;
+}
+
+/* Site subtitle */
+.site-subtitle {
+  margin: 0;
+  font-size: 0.9rem;
+  font-weight: 400;
+  color: var(--text-subtitle);
 }
 
 /* Logo */
 #logo {
   display: block;
-  height: 48px;
+  height: 40px;
   width: auto;
   margin-left: auto;
 }
@@ -148,16 +170,68 @@ main {
 
 .profile {
   display: flex;
-  align-items: flex-start;
+  align-items: center;
   gap: 2rem;
   flex-wrap: wrap;
-  margin-bottom: 3rem;
+  padding: 1rem 0;
+  margin-bottom: 2rem;
+  border-bottom: 1px solid var(--border-color);
 }
 
+.profile-info {
+  flex: 1;
+}
+
+/* Personal name */
+.profile-info h2 {
+  margin: 0 0 0.5rem;
+  font-size: 1.75rem;
+  font-weight: 600;
+  color: var(--text-main);
+}
+
+/* Institutional affiliation */
+.affiliation {
+  margin: 0;
+  line-height: 1.5;
+}
+
+/* Contact information */
+.contact-info {
+  display: grid;
+  grid-template-columns: max-content 1fr;
+  column-gap: 0.75rem;
+  row-gap: 0.25rem;
+  margin: 0.75rem 0 0;
+}
+
+.contact-info dt {
+  color: var(--nav-bg);
+}
+
+.contact-info dd {
+  margin: 0;
+}
+
+/* Professional profiles */
+.professional-profiles {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+}
+
+.separator {
+  color: var(--separator-color);
+}
+
+/* Profile picture */
 #profile-picture {
-  height: 9.5rem;
+  display: block;
+  height: 11rem;
   width: auto;
   margin-left: auto;
+  border-radius: 4px;
 }
 
 /* =============================== */
@@ -169,7 +243,7 @@ footer {
   margin: 0 auto;
   background-color: var(--nav-bg);
   color: var(--text-inverse);
-  padding: var(--pad-y) var(--pad-x);
+  padding: var(--footer-pad-y) var(--pad-x);
 }
 
 footer p {

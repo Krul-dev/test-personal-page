@@ -1,0 +1,33 @@
+/* Academic timelines and publication lists */
+.academic-section {
+  margin: 1.5rem 0;
+}
+
+.academic-list {
+  display: grid;
+  grid-template-columns: minmax(3rem, max-content) minmax(0, 1fr);
+  column-gap: 1.25rem;
+  row-gap: 0.9rem;
+  margin: 0.75rem 0 1.5rem;
+  line-height: 1.5;
+}
+
+.academic-list dt {
+  color: var(--nav-bg);
+}
+
+.academic-list dd {
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+
+@media (max-width: 520px) {
+  .academic-list {
+    grid-template-columns: 1fr;
+    row-gap: 0.25rem;
+  }
+
+  .academic-list dd {
+    margin-bottom: 0.75rem;
+  }
+}

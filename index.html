@@ -3,74 +3,108 @@
   <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta 
+    <meta
       name="description"
       content="Raul Gomez personal webpage"
     >
     <title>Raul Gomez webpage</title>
     <link rel="stylesheet" href="style.css">
-    <link rel="icon" href="/favicon.ico">
+    <link rel="icon" href="favicon.ico">
   </head>
+
   <body>
     <header>
       <div class="header-content">
-	<h1>Raul Gomez webpage</h1>
-        <img src="/images/logotipo-white.svg" alt="logo" id="logo">
+        <div class="site-identity">
+          <h1>Raul Gomez</h1>
+          <p class="site-subtitle">
+            Data Science &middot; Statistics
+          </p>
+        </div>
+    
+        <img
+          src="images/logotipo-white.svg"
+          alt="Tecnologico de Monterrey"
+          id="logo"
+        >
       </div>
-      <img src="/images/waterfalls.jpg" alt="waterfalls" id="banner-image">
+    
+      <img
+        src="images/mural.jpeg"
+        alt="MuralTec"
+        id="banner-image"
+      >
     </header>
 
     <nav id="main-nav">
       <ul>
-	<li><a href="/index.html">Main</a></li>
-	<li><a href="/CVHighlights.html">CV Highlights</a></li>
-	<li><a href="/Research.html">Research</a></li>
-	<li><a href="/Teaching.html">Teaching</a></li>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="CVHighlights.html">CV Highlights</a></li>
+        <li><a href="Research.html">Research</a></li>
+        <li><a href="Teaching.html">Teaching</a></li>
       </ul>
     </nav>
 
     <main>
       <section class="profile">
-          <div class="profile-info">
-            <h2>Dr. Raúl Gómez Muñoz</h2>
-
-            <p>
-              Profesor del Departamento de Ciencias<br>
-              Escuela de Ingeniería y Ciencias<br>
-              Tecnológico de Monterrey, Campus Monterrey
-            </p>
-
-            <p>
-              Email: <a href="mailto:rgomez@tec.mx">rgomez@tec.mx</a>
-            </p>
-          </div>
-        
-	  <img src="/images/raul.jpg" alt="Raul Gomez" id="profile-picture">
-      </section> 
+        <div class="profile-info">
+          <h2>Dr. Raul Gomez</h2>
+      
+          <p class="affiliation">
+            School of Engineering and Sciences<br>
+            Tecnologico de Monterrey
+          </p>
+      
+          <dl class="contact-info">
+            <dt>Email:</dt>
+            <dd>
+              <a href="mailto:rgomez@tec.mx">rgomez@tec.mx</a>
+            </dd>
+      
+            <dt>Profiles:</dt>
+            <dd class="professional-profiles">
+              <a href="YOUR_ORCID_URL">ORCID</a>
+              <span class="separator">|</span>
+              <a href="YOUR_GITHUB_URL">GitHub</a>
+              <span class="separator">|</span>
+              <a href="YOUR_STATHUB_URL">StatHub</a>
+            </dd>
+          </dl>
+        </div>
+      
+        <img
+          src="images/raul.jpg"
+          alt="Raul Gomez"
+          id="profile-picture"
+        >
+      </section>
 
       <section class="research">
-	<h2>Research interest</h2>
+        <h2>Research interest</h2>
+
+        <p>My current work focuses on Statistics and Data Science, with particular interests in statistical modeling, research methodologies, reproducible computational workflows, and the integration of computational tools into mathematical and statistical education.</p> 
+
+	<p>My background in pure mathematics includes research in the representation theory of reductive groups and its applications to harmonic analysis and number theory.</p>
 
         <p>
-          I am interested in the representation theory of reductive groups and its applications to algebraic geometry, harmonic analysis and number theory. Most recently, my research has focused on the study of generalized Whittaker models associated to nilpotent orbits, and on the spectral decomposition of certain homogeneous spaces.
+          for my papers, prepints and presentation notes, please refer
+          to the <a href="research.html">research</a> tab.
         </p>
-
-	<p>
-          for my papers, prepints and presentation notes, please refer to the <a href="/research.html">research</a> tab.
-	</p>
       </section>
 
       <section class="teaching">
         <h2>Teaching</h2>
 
-	<p>
-	During Spring 2017 I will be teaching Math 4310 "linear algebra." For more information about this course, you can refer to the official webpage by clicking <a href="/teaching.html">here.</a>
-	</p>
+        <p>
+          During Fall 2026 I will be teaching MA2003B, MA2006B and MA3001B. 
+          For more information about these courses, please refer to the
+          official <a href="teaching.html">teaching</a> tab.
+        </p>
       </section>
     </main>
 
     <footer>
-      <p>&copy; 2026</p>
+      <p>&copy; 2026 &middot; Raul Gomez</p>
     </footer>
   </body>
 </html>
